@@ -77,19 +77,6 @@ $fuck-agent Fuckify 说了好多次别动框架，你怎么又改了？把右上
 
 前两种只写提示词。Repair 和 AutoRage 检查工作时也遵守「先别动」「只分析」等要求。比如你说「这他妈也太好看了」，它应该让那个按钮活下去。
 
-<details>
-<summary><b>它会偷偷翻我的聊天记录吗？会每次自动启动吗？</b></summary>
-
-没有后台进程。宿主决定是否自动选中 Skill，点名调用最可靠。AutoRage 只在本次技能生效时自查，不能拦截所有回复或提交。
-
-**AGENTS.md 写你希望它怎么干活。RAGE.md 写你为什么差点把它卸了。**
-
-默认使用当前对话和项目根目录已有的 [RAGE.md](examples/RAGE.example.md)。明确让它记住时，才写入可验证的检查项。新项目建议把私人规则加入本地 Git 排除列表，不要把聊天原文提交到仓库。
-
-下面的统计脚本只读你指定的单个文件。想让原文留在电脑上，就直接在终端运行，只把汇总结果交给 Agent。宿主处理对话和文件的方式取决于你的配置。
-
-</details>
-
 ## 红温小票
 
 Python 3.9+，仅用标准库。先拿虚构的五条消息试试。
@@ -120,7 +107,7 @@ python3 skills/fuck-agent/scripts/rage.py "/path/to/chat.jsonl" --checks
 [{"role":"user","content":"你自己点过吗？"}]
 ```
 
-也识别部分 `message` 和 `payload` 包装的文本块。只统计能解析的 user 文本，引用、粘贴的代码和反讽都可能误判。**小票仅供娱乐，请勿拿去给同事打绩效。**
+也识别部分 `message` 和 `payload` 包装的文本块。只统计能解析的 user 文本，引用、粘贴的代码和反讽都可能误判。
 
 ## 骂了真的会变强吗？
 
@@ -142,6 +129,10 @@ python3 skills/fuck-agent/scripts/rage.py "/path/to/chat.jsonl" --checks
 帮我安装这个 Skill：https://github.com/wmzfighting/Fuck_Agent_Skill
 ```
 
+## License
+
+[MIT](LICENSE) © 2026 wmzfighting
+
 ---
 
-<div align="center"><b>祝你下次打开 diff 的时候，嘴里那口水能咽下去。</b></div>
+<div align="center"><b>AGENTS.md 写你希望它怎么干活。RAGE.md 写你为什么差点把它卸了。</b></div>

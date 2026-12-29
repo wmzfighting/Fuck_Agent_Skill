@@ -68,11 +68,11 @@ These are illustrative Fuckify rewrites. Use Unfuck to turn the rant back into a
 
 ## Beyond the roast
 
-Repair uses the original failure as an acceptance test. AutoRage checks likely objections while the skill is active. Host routing varies. There is no background hook. Explicitly ask to remember a check to persist it in a project-local RAGE.md. Keep private preferences out of version control.
+Repair uses the original failure as an acceptance test. AutoRage checks likely objections while the skill is active.
 
 ## Wrapped
 
-Python 3.9+, standard library only. The local script prints aggregate counts in Chinese. It reads one selected file and makes no network requests. Run it yourself to keep raw conversations out of your agent session.
+Python 3.9+, standard library only. The local script prints aggregate counts in Chinese.
 
 ```sh
 python3 skills/fuck-agent/scripts/rage.py --demo
@@ -91,3 +91,11 @@ Send this to your agent.
 ```text
 Install this skill for me: https://github.com/wmzfighting/Fuck_Agent_Skill
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 wmzfighting
+
+---
+
+<div align="center"><b>AGENTS.md tells your agent how to work. RAGE.md tells it why you almost uninstalled it.</b></div>
