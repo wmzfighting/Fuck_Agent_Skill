@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fuck Agent"
+  short_description: "Roast a coding AI while keeping the brief intact"
+  default_prompt: "用 $fuck-agent Fuckify 改写这句话：我让你把头像改圆，你怎么把人给删了？先解释，别动代码。"

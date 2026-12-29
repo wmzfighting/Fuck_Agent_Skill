@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-label="Fuck Agent Skill. Turn rage into regression tests.">
+<defs>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.4" fill="#464145"/></pattern>
+<pattern id="tape" width="36" height="24" patternUnits="userSpaceOnUse"><path fill="#ff5936" d="M0 0H18L0 24H-18ZM36 0H54L36 24H18Z"/></pattern>
+</defs>
+<rect width="1200" height="246" fill="#19181d"/>
+<path fill="url(#dots)" d="M840 0h360v246H710z"/>
+<g font-family="Menlo,Consolas,monospace" font-weight="bold">
+<text x="42" y="53" font-size="21" fill="#ff6846" letter-spacing="3">[ RAGE-DRIVEN DEVELOPMENT ]</text>
+<g font-family="Arial Black,Arial,Helvetica,sans-serif" font-weight="1000" font-size="76" stroke-width="3" letter-spacing="-4">
+<text x="38" y="143" fill="#fff5df" stroke="#fff5df">FUCK AGENT</text>
+<text x="584" y="143" fill="#ff5936" stroke="#ff5936">SKILL</text>
+</g>
+<path d="M830 137h42" stroke="#ff5936" stroke-width="12"/>
+<text x="42" y="205" fill="#fff5df" font-size="24">Turn rage into regression tests.</text>
+<g transform="translate(932 13) scale(5.2)">
+<path fill="#0b0b0e" d="M0 32h39v3H0z"/>
+<path fill="#fd5535" d="M3 21V11h2V6h2v4h3v2h2V7h3V4h2V0h2v3h3v4h2v4h3V8h3V6h2v5h2v4h2v7z"/>
+<path fill="#ffba38" d="M9 20v-6h3v2h3v-5h2V8h2v3h2v4h3v-2h3v6z"/>
+<path fill="#141217" stroke="#141217" stroke-width="2" d="M6 16h27v14H6z"/>
+<path fill="#fff2d8" d="M6 16h27v13H6zM4 18H2v8h2zm31 0h2v8h-2zM10 30h6v2h-6zm13 0h6v2h-6z"/>
+<path fill="#bfa88d" d="M6 27h27v2H6z"/>
+<path fill="#19181d" d="M8 18h23v9H8z"/>
+<path fill="#ff5936" d="M10 19h3v1h2v1h2v2h-4v-1h-3zm19 0h-3v1h-2v1h-2v2h4v-1h3zM17 24h5v1h-5z"/>
+<path fill="#ffbb38" d="M0 2h2v2H0zm36 6h2v2h-2zM27 0h1v2h-1zM1 14h1v1H1z"/>
+</g>
+<text x="1032" y="219" text-anchor="middle" fill="#ffbd48" font-size="14" letter-spacing="2">ERROR 418: I'M HEATED</text>
+</g>
+<rect width="1200" height="9" y="237" fill="url(#tape)"/>
+</svg>

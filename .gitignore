@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+RAGE.md
+*.jsonl
+*.json
+!examples/demo.jsonl
