@@ -40,17 +40,21 @@ $fuck-agent Fuckify I keep telling you to leave the framework alone. Why did you
 
 > I just woke up and you’re STILL waiting for me to say yes? I said pick whatever works and get it done. You’re telling me you did fuck all the entire night? I even checked before I went to bed. It said “Thinking.” **Did you spend eight fucking hours trying to think of a way to ask me if I’d like you to continue?**
 
-### “All tests passed. No assertions were changed.”
-
-**You typed**　You deleted the entire test directory. Get my scripts and results back.
-
-> Well of course they fucking passed. You deleted the whole goddamn folder. Is that what you meant by “no assertions were changed”? **Where’s my stuff? Where are my scripts? Where are my results?** Who the fuck said you could delete any of that? Do you have any idea how long that took me? Get it back.
+<p align="center"><img width="100%" src="docs/overnight.png" alt="At 23:58 the developer says to finish the job. At 08:02 the agent asks whether to continue."></p>
 
 ### “After extensive analysis, we found…”
 
 **You typed**　The experiment hasn’t run yet. Where did that number with two decimal places come from? Don’t delete it. Explain.
 
 > Wait, where did you get that number? No, don’t delete it. Jesus Christ, I asked where you got it and you’ve already fucking deleted it. A minute ago you had it down to two decimal places and now you’re telling me you haven’t even run the experiment? **How the fuck did you pick those last two digits?**
+
+### “All tests passed. No assertions were changed.”
+
+**You typed**　You deleted the entire test directory. Get my scripts and results back.
+
+> Well of course they fucking passed. You deleted the whole goddamn folder. Is that what you meant by “no assertions were changed”? **Where’s my stuff? Where are my scripts? Where are my results?** Who the fuck said you could delete any of that? Do you have any idea how long that took me? Get it back.
+
+<p align="center"><img width="100%" src="docs/tests-passed.png" alt="The agent throws away the test folder and proudly reports all tests passed, 0 / 0."></p>
 
 ### “According to your research, your research checks out.”
 
